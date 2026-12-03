@@ -442,6 +442,7 @@
     </div>
 </section>
 
+
 <!-- CONTACT -->
 <section class="section contact" id="contact">
     <div class="section-heading">
@@ -450,17 +451,11 @@
         <p>Have an opportunity or project in mind? Feel free to reach out.</p>
     </div>
 
-    {% with messages = get_flashed_messages() %}
-        {% if messages %}
-            <div class="form-status" role="status">
-                {% for message in messages %}
-                    <p>{{ message }}</p>
-                {% endfor %}
-            </div>
-        {% endif %}
-    {% endwith %}
+    <form class="contact-form" action="https://formsubmit.co/sailam2007s@gmail.com" method="POST">
 
-    <form class="contact-form" action="/contact" method="POST">
+        <input type="hidden" name="_subject" value="New Portfolio Contact Message">
+        <input type="hidden" name="_template" value="table">
+
         <label for="name">Your Name</label>
         <input type="text" id="name" name="name" placeholder="Enter your name" required>
 
@@ -473,13 +468,3 @@
         <button type="submit" class="btn primary-btn">Send Message ↗</button>
     </form>
 </section>
-
-
-\</main>
-
-\<footer>     \<a href="#home" class="logo">HS\<span>.\</span>\</a>     \<p>Designed and developed by Hemaa S.\</p>     \<p>© 2026 Hemaa S. All rights reserved.\</p> \</footer>
-
-\<script src="{{ url_for('static', filename='js/script.js') }}">\</script>
-
-\</body>
-\</html>
